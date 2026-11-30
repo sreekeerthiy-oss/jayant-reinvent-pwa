@@ -1,5 +1,5 @@
 // Offline cache for the event field app. Bump VERSION whenever index.html changes.
-const VERSION = "wozku-jayant-v1-v5";
+const VERSION = "wozku-jayant-v1-v6";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png"];
 
 self.addEventListener("install", e => {
